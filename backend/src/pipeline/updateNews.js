@@ -9,9 +9,6 @@ import { clusterSignals } from "../services/processing/clusterSignals.js";
 import { filterRecentArticles } from "../utils/filterRecentArticles.js";
 
 export async function updateNewsPipeline() {
-  if (req.headers.authorization !== `Bearer ${process.env.CRON_SECRET}`) {
-    return res.status(401).json({ error: "Unauthorized" });
-  }
   console.log("---- Kagami Pipeline Start ----");
 
   try {

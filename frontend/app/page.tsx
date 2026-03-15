@@ -3,12 +3,9 @@ import { fetchLatestSignals } from "@/lib/api";
 import { Separator } from "@/components/ui/separator";
 import { getTodayFormatted } from "@/lib/today";
 
-
-
 export default async function HomePage() {
   const signals = await fetchLatestSignals();
   const today = getTodayFormatted();
-
   return (
     <main className="space-y-10">
       {/* <Separator className="mb-12" /> */}

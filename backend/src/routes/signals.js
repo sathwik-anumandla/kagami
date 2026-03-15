@@ -14,13 +14,15 @@ router.get("/archive", getArchiveSignals);
 router.get("/dates", getSignalDates);
 
 router.post("/update", async (req, res) => {
+  const auth = req.headers.authorization;
+
+  if (auth !== `Bearer ${process.env.CRON_SECRET}`) {
+    return res.status(401).json({ error: "Unauthorized" });
+  }
 
   await updateNewsPipeline();
 
-  res.json({
-    message: "Pipeline executed"
-  });
-
+  res.json({ message: "Pipeline executed" });
 });
 
 export default router;
