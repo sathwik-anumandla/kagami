@@ -45,7 +45,7 @@ export default function SignalCard({ signal }: { signal: Signal }) {
       </div>
 
       {/* Title */}
-      <h2 className="text-lg font-semibold leading-snug">
+      <h2 className="text-xl font-serif font-semibold leading-snug">
         <a href={signal.url} target="_blank" className="">
           {signal.title}
         </a>

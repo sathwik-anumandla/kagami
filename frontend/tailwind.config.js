@@ -6,9 +6,14 @@ const config = {
     "./lib/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        serif: ['var(--font-serif)', 'serif'],
+        sans: ['var(--font-sans)'],
+      },
+    },
   },
   plugins: [],
-}
+};
 
-export default config
+export default config;

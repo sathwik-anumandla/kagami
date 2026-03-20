@@ -10,7 +10,7 @@ export default async function HomePage() {
     <main className="space-y-10">
       {/* <Separator className="mb-12" /> */}
       <header className="space-y-2 flex items-center gap-2 justify-center select-none">
-        <h1 className="text-2xl font-semibold">Today</h1>
+        <h1 className="text-2xl font-semibold font-serif">Today</h1>
 
         <p className="text-sm text-muted-foreground">{today}</p>
       </header>
